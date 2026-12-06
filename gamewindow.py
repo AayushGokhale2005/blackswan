@@ -39,6 +39,8 @@ def play():
 
     pg.quit()
 
+
+#src of some of the code : Geek for Geeks
 def main_menu():
     while True:
 
